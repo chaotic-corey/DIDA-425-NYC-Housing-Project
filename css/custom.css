@@ -479,3 +479,23 @@ h2 svg {
 .white-link {
     color: #b3b3b3
 }
+
+/* Clicable charts for mobile */ 
+.mobile-chart-link {
+    min-height: 11rem;
+    padding: 1.5rem 1rem;
+    background-color: #fff8f7;
+    color: #76271e;
+    text-decoration: none;
+}
+
+.mobile-chart-link:hover {
+    background-color: #fbeeea;
+    color: #76271e;
+}
+
+.mobile-chart-link .mobile-chart-note {
+    margin-top: 0.4rem;
+    color: #555;
+    font-size: 0.9rem;
+}
